@@ -1,0 +1,220 @@
+/* Loading Page */
+.loading-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: white;
+}
+.spinner{
+    width: 50px;
+    height: 50px;
+    border: 6px solid #ccc;
+    border-top: 6px solid #000;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 10px;
+}
+
+@keyframes spin{
+    0%{transform: rotate(0deg);}
+    100%{transform: rotate(360deg);}
+}
+
+.h1,h1{
+    font-weight: 600 !important;
+    font-size: 60px;
+}
+.h2,h2{
+    font-weight: 500;
+    font-size: 50;
+}
+.h3,h3{
+    font-weight: 400;
+    font-size: 40px;
+}
+.h4,h4{
+    font-weight: 300;
+    font-size: 30;
+}
+.h5,h5{
+    font-weight: 200;
+    font-size: 25px;
+}
+.h6,h6{
+    font-weight: 100;
+    font-size: 20px;
+}
+.p,p{
+    font-weight: 100 !important;
+    font-size: 20px;
+}
+.bg-light{
+    border-bottom: 0.3px solid #98FB98;
+}
+.searchbar{
+    width: 350px;
+    height: 35px;
+    border: none;
+    border-bottom: 1px solid #98FB98;
+}
+.navbar{
+    position: relative;
+}
+.navicons{
+    font-size: 25px;
+    color: black;
+    padding: 10px;
+    justify-content: end;
+    float: right;
+}
+.navicons:hover{
+    color: #006400;
+}
+.navlinks{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.navlinks li .link{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.navlinks li .link:hover{
+    color: #006400;
+}
+.carousel-caption{
+    left: 5%;
+    right: auto;
+    text-align: left;
+}
+.carousel-heading{
+    color: #006400;
+}
+.carousel-subtitle{
+    color: #4F7942;
+}
+.fea-card{
+    width: 150px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+.fea-card:hover{
+    border: 2px solid #006400;
+}
+.fea-card img{
+    width: 100%;
+    height: auto;
+}
+.box{
+    width: 20px;
+    height: 10px;
+    background-color: #4F7942;
+    float: right;
+}
+.land-card{
+    width: 300px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+.land-card:hover{
+    border: 2px solid #006400;
+}
+
+.product-card{
+    width: 300px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.imageFea {
+    border-radius: 15px;
+}
+
+.card-fea{
+    width: 300px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.footer{
+    background-color: #f0f3f2;
+
+}
+.footheading{
+    color: #006400;
+}
+.links{
+    list-style: none;
+}
+.links li .footlinks{
+    text-decoration: none;
+    color: #000;
+}
+.links li .footlinks:hover{
+    color: #006400;
+}
+
+@media (max-width:786px) {
+    .h1,h1{
+        font-weight: 400 !important;
+        font-size: 40px;
+    }
+    .h2,h2{
+        font-weight: 400;
+        font-size: 30;
+    }
+    .h3,h3{
+        font-weight: 300;
+        font-size: 25px;
+    }
+    .h4,h4{
+        font-weight: 300;
+        font-size: 20px;
+    }
+    .h5,h5{
+        font-weight: 200;
+        font-size: 20px;
+    }
+    .h6,h6{
+        font-weight: 100;
+        font-size: 15px;
+    }
+    .p,p{
+        font-weight: 100 !important;
+        font-size: 10px;
+    }
+    .logo{
+        width: 80px;
+    }
+    .navlinks{
+        flex-direction: column;
+    }
+    .fea-card{
+        min-width: 150px;
+    }
+        
+}
+
+@media (max-width:480px) {
+    .carosels{
+        width: 100%;
+    }
+}
+
